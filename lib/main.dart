@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   runApp(const MyApp());
@@ -38,7 +37,7 @@ class _MyAppState extends State<MyApp> {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         appBar: AppBar(
-          title: Text('Gym Tracker', style: TextStyle(color: Colors.white)),
+          title: Text('Gym Streak', style: TextStyle(color: Colors.white)),
           backgroundColor: Colors.blue[700],
         ),
         body: Container(
